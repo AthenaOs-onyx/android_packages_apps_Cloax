@@ -15,9 +15,9 @@
      limitations under the License.
 -->
 <resources>
-    <string name="app_name">Sandbox</string>
+    <string name="app_name">Cloax</string>
     <!-- Main screen -->
-    <string name="sandbox_title">Sandbox</string>
+    <string name="sandbox_title">Cloax</string>
     <string name="search_hint">Uygulamalarda ara\u2026</string>
     <string name="tab_apps">Uygulamalar</string>
     <string name="tab_notifications">Bildirimler</string>
@@ -52,7 +52,7 @@
     <string name="isolate_app_title">Isolate App</string>
     <string name="isolate_app_description">Isolate from other apps, restrict permissions and settings</string>
     <!-- Sandbox sub-settings -->
-    <string name="sandbox_options_title">Sandbox Options</string>
+    <string name="sandbox_options_title">Cloax Options</string>
     <string name="restrict_internet_title">Restrict Internet</string>
     <string name="restrict_internet_description">Strip network access from this app</string>
     <string name="restrict_storage_title">Restrict Storage</string>
@@ -200,11 +200,11 @@
     <string name="settings_behavior_screen_off">Ekran kapanınca tekrar kilitle</string>
     <string name="settings_behavior_screen_off_summary">Uygulamalar arasında geçişte açık tut, ekran kapanınca kilitle</string>
     <string name="settings_behavior_on_kill">Yalnızca kapatıldığında kilitle</string>
-    <string name="settings_behavior_on_kill_summary">Sandbox zorla kapatılana kadar açık tut</string>
+    <string name="settings_behavior_on_kill_summary">Cloax zorla kapatılana kadar açık tut</string>
     <string name="settings_private_behavior_title">Private section behavior</string>
     <string name="settings_private_behavior_summary">Controls when the private apps section locks</string>
     <string name="settings_private_on_leave">Ayrılınca daralt</string>
-    <string name="settings_private_on_leave_summary">Sandbox uygulamasından çıkınca daralt ve kilitle</string>
+    <string name="settings_private_on_leave_summary">Cloax uygulamasından çıkınca daralt ve kilitle</string>
     <string name="settings_private_timeout">Zaman aşımından sonra daralt</string>
     <string name="settings_private_timeout_summary">Collapse after %ds of leaving the app</string>
     <string name="settings_timeout_title">Kilit Zaman Aşımı</string>
@@ -229,7 +229,7 @@
     <string name="timeout_300s">5 minutes</string>
     <!-- Authenticate activity -->
     <string name="auth_title_unlock">Unlock %s</string>
-    <string name="auth_prompt">Enter your Sandbox credential to unlock %s</string>
+    <string name="auth_prompt">Enter your Cloax credential to unlock %s</string>
     <string name="biometric_title">Özel Uygulamaların Kilidini Açın</string>
     <string name="biometric_use_pin">PIN kullan</string>
     <string name="biometric_use_password">Şifre Kullan</string>

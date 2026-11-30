@@ -15,9 +15,9 @@
      limitations under the License.
 -->
 <resources>
-    <string name="app_name">Sandbox</string>
+    <string name="app_name">Cloax</string>
     <!-- Main screen -->
-    <string name="sandbox_title">Sandbox</string>
+    <string name="sandbox_title">Cloax</string>
     <string name="search_hint">Пошук додатків\u2026</string>
     <string name="tab_apps">Додатки</string>
     <string name="tab_notifications">Сповіщення</string>
@@ -200,11 +200,11 @@
     <string name="settings_behavior_screen_off">Повторне блокування при вимкненому екрані</string>
     <string name="settings_behavior_screen_off_summary">Тримати розблокованим під час перемикання програм, блокування екрана вимкнено</string>
     <string name="settings_behavior_on_kill">Повторно блокувати лише після вбиття</string>
-    <string name="settings_behavior_on_kill_summary">Тримати розблокованим, доки Sandbox не буде примусово закрито</string>
+    <string name="settings_behavior_on_kill_summary">Тримати розблокованим, доки Cloax не буде примусово закрито</string>
     <string name="settings_private_behavior_title">Private section behavior</string>
     <string name="settings_private_behavior_summary">Controls when the private apps section locks</string>
     <string name="settings_private_on_leave">Згортати під час виходу</string>
-    <string name="settings_private_on_leave_summary">Згорнути та заблокувати після виходу з програми Sandbox</string>
+    <string name="settings_private_on_leave_summary">Згорнути та заблокувати після виходу з програми Cloax</string>
     <string name="settings_private_timeout">Згорнути після тайм-ауту</string>
     <string name="settings_private_timeout_summary">Collapse after %ds of leaving the app</string>
     <string name="settings_timeout_title">Час очікування блокування</string>
@@ -229,7 +229,7 @@
     <string name="timeout_300s">5 хвилин</string>
     <!-- Authenticate activity -->
     <string name="auth_title_unlock">Unlock %s</string>
-    <string name="auth_prompt">Enter your Sandbox credential to unlock %s</string>
+    <string name="auth_prompt">Enter your Cloax credential to unlock %s</string>
     <string name="biometric_title">Розблокувати приватні додатки</string>
     <string name="biometric_use_pin">Використати PIN</string>
     <string name="biometric_use_password">Використати пароль</string>

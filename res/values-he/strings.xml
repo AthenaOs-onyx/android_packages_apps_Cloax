@@ -52,7 +52,7 @@
     <string name="isolate_app_title">Isolate App</string>
     <string name="isolate_app_description">Isolate from other apps, restrict permissions and settings</string>
     <!-- Sandbox sub-settings -->
-    <string name="sandbox_options_title">Sandbox Options</string>
+    <string name="sandbox_options_title">Cloax Options</string>
     <string name="restrict_internet_title">Restrict Internet</string>
     <string name="restrict_internet_description">Strip network access from this app</string>
     <string name="restrict_storage_title">Restrict Storage</string>
@@ -200,11 +200,11 @@
     <string name="settings_behavior_screen_off">נעילה מחדש לאחר כיבוי המסך</string>
     <string name="settings_behavior_screen_off_summary">Keep unlocked when switching apps, lock on screen off</string>
     <string name="settings_behavior_on_kill">Re-lock only when killed</string>
-    <string name="settings_behavior_on_kill_summary">Keep unlocked until Sandbox is force closed</string>
+    <string name="settings_behavior_on_kill_summary">Keep unlocked until Cloax is force closed</string>
     <string name="settings_private_behavior_title">Private section behavior</string>
     <string name="settings_private_behavior_summary">Controls when the private apps section locks</string>
     <string name="settings_private_on_leave">Collapse when leaving</string>
-    <string name="settings_private_on_leave_summary">Collapse and lock when leaving Sandbox app</string>
+    <string name="settings_private_on_leave_summary">Collapse and lock when leaving Cloax app</string>
     <string name="settings_private_timeout">Collapse after timeout</string>
     <string name="settings_private_timeout_summary">Collapse after %ds of leaving the app</string>
     <string name="settings_timeout_title">Lock Timeout</string>
@@ -229,7 +229,7 @@
     <string name="timeout_300s">5 minutes</string>
     <!-- Authenticate activity -->
     <string name="auth_title_unlock">Unlock %s</string>
-    <string name="auth_prompt">Enter your Sandbox credential to unlock %s</string>
+    <string name="auth_prompt">Enter your Cloax credential to unlock %s</string>
     <string name="biometric_title">Unlock Private Apps</string>
     <string name="biometric_use_pin">Use PIN</string>
     <string name="biometric_use_password">שימוש בסיסמה</string>
