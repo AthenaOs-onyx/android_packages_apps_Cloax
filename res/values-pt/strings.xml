@@ -238,4 +238,5 @@
     <string name="verify_pin_prompt">Digite o seu PIN atual para alterar a segurança</string>
     <string name="verify_password_prompt">Digite sua senha atual para mudar a segurança</string>
     <string name="verify_pattern_prompt">Desenhe o seu padrão atual para mudar a segurança</string>
+    <string name="action_restore">Restaurar</string>
 </resources>
